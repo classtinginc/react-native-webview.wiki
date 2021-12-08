@@ -5,7 +5,7 @@ Welcome to the react-native-webview wiki!
 기존 https://github.com/react-native-webview/react-native-webview 라이브러리를 커스터마이징하여 사용하고 있으며,  
 NPM 을 통해 내려받아 사용하는 것이 아닌, 본 레포의 태그를 기준으로 내려받아 사용하고 있습니다.
 
-본 라이브러리를 바로 사용하기 위해서는 TS로 작성된 코드를 JS로 변환한 후 사용해야하는 문제점이 있기 때문에 이를 돕기 위한 스크립트가 추가되어있습니다.
+⚠️ 본 라이브러리를 바로 사용하기 위해서는 **TS로 작성된 코드를 JS로 변환한 후 사용**해야하는 문제점이 있기 때문에 이를 돕기 위한 스크립트가 추가되어있습니다.
 (classting 브랜치 > scripts/release.sh)
 
 배포 절차는 아래와 같습니다.
