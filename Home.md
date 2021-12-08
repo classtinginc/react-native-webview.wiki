@@ -18,18 +18,18 @@ NPM 을 통해 내려받아 사용하는 것이 아닌, 본 레포의 태그를 
   4-1. package.json 의 버전 변경 (배포하고자 하는 버전)
   4-2. 아래 명령어 입력하여 빌드/릴리즈 커밋/태그 생성 (package.json 버전과 일치하도록 명령어를 입력합니다)
 
-  yarn release v11.0.2-ct.2
+  yarn release 11.0.2-ct.2
 
 5. 배포 완료
 ```
 
-태그가 정상적으로 push 될 경우 필요한 프로젝트에서 아래와 같이 내려받아 사용할 수 있습니다.
+태그가 정상적으로 push 되었다면, 필요한 프로젝트에서 아래와 같이 내려받아 사용할 수 있습니다.
 
 ```js
 // package.json
 {
   "dependencies": {
-    "react-native-webview": "github:classtinginc/react-native-webview#v11.0.2-ct.2"
+    "react-native-webview": "github:classtinginc/react-native-webview#11.0.2-ct.2"
   }
 }
 ```
